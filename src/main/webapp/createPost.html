@@ -1,0 +1,97 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Create Post</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<form action="CreatePostServlet">-->
+<!--    <label>Enter title</label>-->
+<!--    <input type="text" name="title" placeholder="Enter post's title" required/>-->
+
+<!--    <br/><br/>-->
+
+<!--    <label>Enter content</label>-->
+<!--    <input type="text" name="content" placeholder="Enter post's content" required/>-->
+
+<!--    <br/><br/>-->
+
+<!--    <input type="submit" value="createpost"/>-->
+<!--</form>-->
+<!--</body>-->
+<!--</html>-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Post</title>
+    <style>
+        body {
+            background-color: #f9f9f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background: #fff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+<form action="CreatePostServlet">
+    <h1>Create Post</h1>
+
+    <label>Enter title</label>
+    <input type="text" name="title" placeholder="Enter post's title" required/>
+
+    <label>Enter content</label>
+    <input type="text" name="content" placeholder="Enter post's content" required/>
+
+    <input type="submit" value="Create Post"/>
+</form>
+</body>
+</html>
